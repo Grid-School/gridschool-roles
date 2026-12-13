@@ -1,6 +1,6 @@
 # Engineering roles posted in the last few days
 
-81 US software engineering roles, posted in the last 3 days, from companies' own job boards. Updated December 12, 2026.
+73 US software engineering roles, posted in the last 3 days, from companies' own job boards. Updated December 13, 2026.
 
 Every link goes to the company's own posting. We don't sit in between. The list is gathered automatically from public job boards, so check the posting before you apply; some will have closed.
 
@@ -10,6 +10,7 @@ A fresh posting has fewer applicants ahead of you. If you've been sending applic
 
 | Company | Role | Where | Posted |
 | --- | --- | --- | --- |
+| Clera | [Founding Forward Deployed Engineer](https://jobs.ashbyhq.com/Clera/a904de38-4197-4229-96f1-b9b379c590f0) | New York (remote) | 2026-12-12 |
 | Dyna Robotics | [Forward Deployed Engineer, Robotics Software](https://jobs.ashbyhq.com/dyna-robotics/1c66aa32-f782-45fa-b0d6-7d246959b4d2) | Redwood City, CA | 2026-12-12 |
 | Sauna | [Forward Deployed Engineer](https://jobs.ashbyhq.com/sauna.ai/aa78d487-4a6d-4445-8a6c-380e1eca0aec) | San Francisco | 2026-12-12 |
 | Handshake | [Forward Deployed Engineer, LLM Safety](https://jobs.ashbyhq.com/handshake/900c3f02-ea0e-493c-b2c9-51d444003bc1) | San Francisco, CA | 2026-12-11 |
@@ -21,16 +22,15 @@ A fresh posting has fewer applicants ahead of you. If you've been sending applic
 | Worldscape Technology | [AFSIM Software Engineer, Forward Deployed](https://jobs.lever.co/worldscape-technology/a4c4b6e4-daf6-4123-97c1-0e877a2c0b7a) | Redmond, Washington | 2026-12-10 |
 | Celonis | [Deployment Engineer](https://job-boards.greenhouse.io/celonis/jobs/8231506003?gh_jid=8231506003) | New York, US, New York | 2026-12-10 |
 | Celonis | [Deployment Engineer](https://job-boards.greenhouse.io/celonis/jobs/8173306003?gh_jid=8173306003) | Raleigh, US, North Carolina | 2026-12-10 |
-| AgentDynamics | [Forward Deployed Software Engineer (Early Career)](https://jobs.ashbyhq.com/agentdynamics/b96f5d3b-7c7d-4715-b2c5-bddc32e9f346) | San Francisco Bay Area | 2026-12-10 |
-| Kong | [Senior Partner Solutions Engineer](https://jobs.ashbyhq.com/kong/d2f6c570-0783-4f4a-918b-51600e520804) | Washington, United States (remote) | 2026-12-09 |
-| Kong | [Senior Partner Solutions Engineer](https://jobs.ashbyhq.com/kong/c9e61deb-abb7-4235-a1a8-cfa801a302cb) | California, United States (remote) | 2026-12-09 |
-| Clera | [Forward Deployed Engineer (Robotics)](https://jobs.ashbyhq.com/Clera/b045d3ce-176f-46a1-907e-29a48ed65499) | New Jersey | 2026-12-09 |
-| OpenEye | [Customer Solutions Engineer](https://job-boards.greenhouse.io/openeye/jobs/8960017002) | Liberty Lake, Washington | 2026-12-09 |
 
 ## AI and machine learning
 
 | Company | Role | Where | Posted |
 | --- | --- | --- | --- |
+| Clera | [AI Engineer, Core Product](https://jobs.ashbyhq.com/Clera/e7c4ab53-64b6-4908-b3b4-5e8b15451bf3) | San Francisco | 2026-12-13 |
+| Clera | [Machine Learning Engineer (Mid-Level)](https://jobs.ashbyhq.com/Clera/aa773d67-cf31-45ee-abe2-0e9edd56df9a) | San Francisco | 2026-12-12 |
+| Twilio | [Machine Learning Engineer L3](https://job-boards.greenhouse.io/twilio/jobs/8476926) | Remote - US | 2026-12-12 |
+| Twilio | [Machine Learning Engineer L2](https://job-boards.greenhouse.io/twilio/jobs/8476922) | Remote - US | 2026-12-12 |
 | DiDi Labs | [Machine Learning Engineer - Agentic AI](https://job-boards.greenhouse.io/didi/jobs/8477977) | San Jose, CA | 2026-12-12 |
 | Zone 5 Technologies | [AI Assisted Software Engineer](https://job-boards.greenhouse.io/zone5technologies/jobs/5509341008) | United States | 2026-12-12 |
 | Aledade | [Senior Security Engineer II - AI](https://jobs.lever.co/aledade/22a2f7ad-3ce5-4141-9d6a-4c21cbca1012) | Washington DC (remote) | 2026-12-11 |
@@ -42,11 +42,6 @@ A fresh posting has fewer applicants ahead of you. If you've been sending applic
 | Apptronik | [Software Engineer, ML (MLOps)](https://boards.greenhouse.io/apptronik/jobs/6288624004?gh_jid=6288624004) | Sunnyvale, CA | 2026-12-10 |
 | Kira | [Senior Applied AI Engineer](https://jobs.ashbyhq.com/kira/6a983396-b071-41cb-9090-8e87f5690d3a) | New York; San Francisco | 2026-12-10 |
 | Astronomer | [Software Engineer, AI Orchestration (OSS) - Bay Area](https://jobs.ashbyhq.com/astronomer/713d8209-b6be-4146-8032-db9748f06b58) | Bay Area | 2026-12-10 |
-| Mozilla | [Senior Machine Learning Engineer](https://job-boards.greenhouse.io/mozilla/jobs/8462997) | Remote US | 2026-12-10 |
-| SirenOpt | [Senior Machine Learning Engineer](https://job-boards.greenhouse.io/sirenopt/jobs/4545886009) | San Leandro, California, United States | 2026-12-10 |
-| Anduril Industries | [Senior Machine Learning Tracking Engineer](https://boards.greenhouse.io/andurilindustries/jobs/5322234007?gh_jid=5322234007) | Broomfield, Colorado, United States | 2026-12-09 |
-| Anduril Industries | [Senior Machine Learning Tracking Engineer](https://boards.greenhouse.io/andurilindustries/jobs/5322230007?gh_jid=5322230007) | Waltham, Massachusetts, United States | 2026-12-09 |
-| Everpure | [Senior Applied AI Engineer](https://job-boards.greenhouse.io/purestorage/jobs/8440782) | Santa Clara, California | 2026-12-09 |
 
 ## Data and infrastructure
 
@@ -72,9 +67,6 @@ A fresh posting has fewer applicants ahead of you. If you've been sending applic
 | Anduril Industries | [Deployed Site Reliability Engineer](https://boards.greenhouse.io/andurilindustries/jobs/5324280007?gh_jid=5324280007) | Waltham, Massachusetts, United States | 2026-12-11 |
 | Anduril Industries | [Site Reliability Engineer](https://boards.greenhouse.io/andurilindustries/jobs/5324279007?gh_jid=5324279007) | Waltham, Massachusetts, United States | 2026-12-11 |
 | Lucid Motors | [Senior Embedded Software Engineer, Platform Software](https://lucidmotors.com/careers/search/5317773007?gh_jid=5317773007) | Newark, CA | 2026-12-11 |
-| AMP: AI-Powered Sortation for Waste and Recycling | [Software Engineer - Cloud](https://job-boards.greenhouse.io/ampsortation/jobs/8228714003) | Louisville, Colorado; Portsmouth, Virginia | 2026-12-10 |
-| nCino, Inc. | [Associate Software Engineer - AWS Platform](https://job-boards.greenhouse.io/ncinoinc/jobs/4530620009) | US - North Carolina - HQ | 2026-12-09 |
-| Accenture Federal Services | [Dataverse & Platform Integration Engineer](https://boards.greenhouse.io/accenturefederalservices/jobs/4735281006?gh_jid=4735281006) | Washington, DC | 2026-12-09 |
 
 ## Frontend and mobile
 
@@ -82,12 +74,14 @@ A fresh posting has fewer applicants ahead of you. If you've been sending applic
 | --- | --- | --- | --- |
 | Zeta Global | [Senior Frontend Engineer](https://job-boards.greenhouse.io/zetaglobal/jobs/6290563004) | Remote - United States | 2026-12-11 |
 | Zeta Global | [Senior Frontend Engineer](https://job-boards.greenhouse.io/zetaglobal/jobs/6281761004) | San Francisco, CA | 2026-12-11 |
-| Toshiba Global Commerce Solutions - External | [Software Engineer IV- Mobile Development](https://job-boards.greenhouse.io/toshibaglobalcommercesolutions/jobs/5301813007) | Durham, NC | 2026-12-09 |
 
 ## Backend and full stack
 
 | Company | Role | Where | Posted |
 | --- | --- | --- | --- |
+| Clera | [Founding Backend Engineer](https://jobs.ashbyhq.com/Clera/276e2cd0-c637-4cb4-b217-2cd6b50c80ec) | New York City | 2026-12-12 |
+| Clera | [Full-Stack Software Engineer, Design](https://jobs.ashbyhq.com/Clera/e448ecc8-4d62-42f8-88fe-11f4a8702a1b) | San Francisco | 2026-12-12 |
+| Twilio | [Software Engineer (L2)](https://job-boards.greenhouse.io/twilio/jobs/8476924) | Remote - US | 2026-12-12 |
 | DiDi Labs | [Software Engineer / Sr. Software Engineer, Planning Selection Autonomy](https://job-boards.greenhouse.io/didi/jobs/8477976) | San Jose, CA | 2026-12-12 |
 | ATOMS | [Back-End Engineer - Fleet Management](https://job-boards.greenhouse.io/cssmerge/jobs/8982051002) | San Francisco, CA | 2026-12-11 |
 | ATOMS | [Full-Stack Engineer - Fleet Management](https://job-boards.greenhouse.io/cssmerge/jobs/8980602002) | San Francisco, CA | 2026-12-11 |
@@ -102,14 +96,12 @@ A fresh posting has fewer applicants ahead of you. If you've been sending applic
 | OpenAI | [Software Engineer, Workplace Systems](https://jobs.ashbyhq.com/openai/5b9d3824-12a3-4574-9d85-932b690ad43f) | Mountain View; San Francisco | 2026-12-11 |
 | DMC Engineering - Campus Recruiting | [Entry Level Software Engineer (University of Dayton Spring 2027)](https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509058008) | Chicago (Headquarters); Seattle | 2026-12-11 |
 | DMC Engineering - Campus Recruiting | [Entry Level Software Engineer (University of Cincinnati Spring 2027)](https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509055008) | Chicago (Headquarters); Seattle | 2026-12-11 |
-| Clera | [Software Engineer, Video Pipeline](https://jobs.ashbyhq.com/Clera/26d11278-e165-4525-b47b-1582f0856816) | San Francisco | 2026-12-11 |
 | Anduril Industries | [Rust Software Engineer, Secure Communications](https://boards.greenhouse.io/andurilindustries/jobs/5322036007?gh_jid=5322036007) | Reston, Virginia, United States | 2026-12-11 |
 | Anduril Industries | [Field Software Engineer](https://boards.greenhouse.io/andurilindustries/jobs/5323709007?gh_jid=5323709007) | Broomfield, Colorado, United States; Fort Collins, Colorado, United States | 2026-12-11 |
 | Bandwidth | [Sr. Software Engineer (Messaging)](https://job-boards.greenhouse.io/bandwidth/jobs/8469669) | Raleigh, NC | 2026-12-11 |
 | Bandwidth | [Sr. Software Engineer (Billing)](https://job-boards.greenhouse.io/bandwidth/jobs/8448189) | Raleigh, NC | 2026-12-11 |
 | Periodic Labs | [Software Engineer, Autonomous Lab](https://jobs.ashbyhq.com/periodic-labs/08f2c766-fdab-41d8-b261-cfb0190a8481) | Menlo Park, CA | 2026-12-11 |
 | Pariveda Solutions | [Senior Software Engineer](https://jobs.ashbyhq.com/pariveda/a6900d11-a390-4a21-a2bb-9b2945706872) | San Francisco | 2026-12-10 |
-| Charta Health | [Software Engineer](https://jobs.ashbyhq.com/chartahealth/2b4de7d2-69f9-43ce-98f0-72faef377d0d) | San Francisco; New York City | 2026-12-10 |
 | Smartsheet Job Ads | [Senior Software Engineer (Backend Development)](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8474399) | Bellevue, WA, USA | 2026-12-10 |
 
 ---
