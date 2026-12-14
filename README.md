@@ -1,6 +1,6 @@
 # Engineering roles posted in the last few days
 
-73 US software engineering roles, posted in the last 3 days, from companies' own job boards. Updated December 13, 2026.
+60 US software engineering roles, posted in the last 3 days, from companies' own job boards. Updated December 14, 2026.
 
 Every link goes to the company's own posting. We don't sit in between. The list is gathered automatically from public job boards, so check the posting before you apply; some will have closed.
 
@@ -10,6 +10,7 @@ A fresh posting has fewer applicants ahead of you. If you've been sending applic
 
 | Company | Role | Where | Posted |
 | --- | --- | --- | --- |
+| Clera | [Forward Deployed Engineer](https://jobs.ashbyhq.com/Clera/d43fbb9f-e0c8-4335-9e59-90837287da2e) | New York (remote) | 2026-12-13 |
 | Clera | [Founding Forward Deployed Engineer](https://jobs.ashbyhq.com/Clera/a904de38-4197-4229-96f1-b9b379c590f0) | New York (remote) | 2026-12-12 |
 | Dyna Robotics | [Forward Deployed Engineer, Robotics Software](https://jobs.ashbyhq.com/dyna-robotics/1c66aa32-f782-45fa-b0d6-7d246959b4d2) | Redwood City, CA | 2026-12-12 |
 | Sauna | [Forward Deployed Engineer](https://jobs.ashbyhq.com/sauna.ai/aa78d487-4a6d-4445-8a6c-380e1eca0aec) | San Francisco | 2026-12-12 |
@@ -17,18 +18,13 @@ A fresh posting has fewer applicants ahead of you. If you've been sending applic
 | 9th Way Insignia | [AI Solutions Engineer](https://job-boards.greenhouse.io/9thwayinsignia/jobs/5509130008) | Washington, District of Columbia, United States | 2026-12-11 |
 | Handshake | [Forward Deployed Engineer](https://jobs.ashbyhq.com/handshake/593e9ac8-e9c9-4f95-9c34-fa674fcfbbad) | San Francisco, CA | 2026-12-11 |
 | Grafana Labs | [Senior Solutions Engineer, Acquisition / West Coast / Remote](https://job-boards.greenhouse.io/grafanalabs/jobs/6267334004) | United States (Remote) | 2026-12-11 |
-| SpruceID | [Senior Solutions Engineer](https://jobs.ashbyhq.com/spruceid/8d4119fe-8b6e-43ed-95b4-ff1d60b06a7a) | United States (remote) | 2026-12-10 |
-| Provectus | [Forward Deployed Engineer.](https://jobs.lever.co/provectus/f81d5b1d-ce33-4966-ac47-0bcbfad7e42c) | New York; New Jersey +2 | 2026-12-10 |
-| Worldscape Technology | [AFSIM Software Engineer, Forward Deployed](https://jobs.lever.co/worldscape-technology/a4c4b6e4-daf6-4123-97c1-0e877a2c0b7a) | Redmond, Washington | 2026-12-10 |
-| Celonis | [Deployment Engineer](https://job-boards.greenhouse.io/celonis/jobs/8231506003?gh_jid=8231506003) | New York, US, New York | 2026-12-10 |
-| Celonis | [Deployment Engineer](https://job-boards.greenhouse.io/celonis/jobs/8173306003?gh_jid=8173306003) | Raleigh, US, North Carolina | 2026-12-10 |
 
 ## AI and machine learning
 
 | Company | Role | Where | Posted |
 | --- | --- | --- | --- |
-| Clera | [AI Engineer, Core Product](https://jobs.ashbyhq.com/Clera/e7c4ab53-64b6-4908-b3b4-5e8b15451bf3) | San Francisco | 2026-12-13 |
-| Clera | [Machine Learning Engineer (Mid-Level)](https://jobs.ashbyhq.com/Clera/aa773d67-cf31-45ee-abe2-0e9edd56df9a) | San Francisco | 2026-12-12 |
+| Clera | [Research Engineer, AI Evals](https://jobs.ashbyhq.com/Clera/374dc719-18cd-4da0-8efd-12f011101d35) | Palo Alto (remote) | 2026-12-13 |
+| Clera | [Founding AI/ML Engineer](https://jobs.ashbyhq.com/Clera/51400881-fbf6-470d-a089-54c64d7bdea8) | San Jose (remote) | 2026-12-13 |
 | Twilio | [Machine Learning Engineer L3](https://job-boards.greenhouse.io/twilio/jobs/8476926) | Remote - US | 2026-12-12 |
 | Twilio | [Machine Learning Engineer L2](https://job-boards.greenhouse.io/twilio/jobs/8476922) | Remote - US | 2026-12-12 |
 | DiDi Labs | [Machine Learning Engineer - Agentic AI](https://job-boards.greenhouse.io/didi/jobs/8477977) | San Jose, CA | 2026-12-12 |
@@ -37,16 +33,12 @@ A fresh posting has fewer applicants ahead of you. If you've been sending applic
 | Topsort | [Senior AI Engineer](https://job-boards.greenhouse.io/topsort/jobs/5509377008) | San Francisco, California, United States | 2026-12-11 |
 | XPENG | [Senior Machine Learning Engineer, Robotics](https://job-boards.greenhouse.io/xpengmotors/jobs/8983831002) | Santa Clara, CA | 2026-12-11 |
 | Parallel Systems | [Senior Machine Learning/Computer Vision Engineer](https://boards.greenhouse.io/parallel/jobs/5324806007?gh_jid=5324806007) | Los Angeles, CA | 2026-12-11 |
-| SumerSports | [ML Ops Platform Engineer](https://news.ycombinator.com/item?id=50848540) | Remote (US); US Work Authorization Required - ** No Visa Sponsorship or Transfer support at this time ** | 2026-12-11 |
-| Multifactor | [Senior Software Engineer, Agent Infrastructure; Senior Full-Stack Engineer](https://news.ycombinator.com/item?id=50844602) | San Francisco | 2026-12-10 |
-| Apptronik | [Software Engineer, ML (MLOps)](https://boards.greenhouse.io/apptronik/jobs/6288624004?gh_jid=6288624004) | Sunnyvale, CA | 2026-12-10 |
-| Kira | [Senior Applied AI Engineer](https://jobs.ashbyhq.com/kira/6a983396-b071-41cb-9090-8e87f5690d3a) | New York; San Francisco | 2026-12-10 |
-| Astronomer | [Software Engineer, AI Orchestration (OSS) - Bay Area](https://jobs.ashbyhq.com/astronomer/713d8209-b6be-4146-8032-db9748f06b58) | Bay Area | 2026-12-10 |
 
 ## Data and infrastructure
 
 | Company | Role | Where | Posted |
 | --- | --- | --- | --- |
+| Blueprint Technologies | [Data Engineer](https://job-boards.greenhouse.io/bpcs/jobs/8484198) | Washington, DC Metro Area (DMV) | 2026-12-14 |
 | Wayve | [Senior Software Engineer, Embedded Automotive Platforms](https://jobs.ashbyhq.com/wayve/e5138d04-38ed-41df-95fc-d3774d212419) | Sunnyvale, California USA | 2026-12-12 |
 | Grow Therapy | [Software Engineer, Benefit Platform](https://jobs.ashbyhq.com/grow-therapy/880f535d-064c-4957-854b-5fde93ba9fd3) | New York City | 2026-12-11 |
 | Zeta Global | [Lead Data Engineer](https://job-boards.greenhouse.io/zetaglobal/jobs/6290645004) | Remote - United States | 2026-12-11 |
@@ -64,14 +56,12 @@ A fresh posting has fewer applicants ahead of you. If you've been sending applic
 | CTC Lateral - Website & LinkedIn | [Windows Server Engineer - Infrastructure](https://job-boards.greenhouse.io/chicagotrading/jobs/4763058005) | Chicago, Illinois, United States | 2026-12-11 |
 | The New York Times | [Lead Engineer, People Data & Insights](https://job-boards.greenhouse.io/thenewyorktimes/jobs/4762655005) | New York, NY | 2026-12-11 |
 | Bandwidth | [Sr. Data Platform Engineer](https://job-boards.greenhouse.io/bandwidth/jobs/8448132) | Raleigh, NC | 2026-12-11 |
-| Anduril Industries | [Deployed Site Reliability Engineer](https://boards.greenhouse.io/andurilindustries/jobs/5324280007?gh_jid=5324280007) | Waltham, Massachusetts, United States | 2026-12-11 |
-| Anduril Industries | [Site Reliability Engineer](https://boards.greenhouse.io/andurilindustries/jobs/5324279007?gh_jid=5324279007) | Waltham, Massachusetts, United States | 2026-12-11 |
-| Lucid Motors | [Senior Embedded Software Engineer, Platform Software](https://lucidmotors.com/careers/search/5317773007?gh_jid=5317773007) | Newark, CA | 2026-12-11 |
 
 ## Frontend and mobile
 
 | Company | Role | Where | Posted |
 | --- | --- | --- | --- |
+| TextNow, Inc. | [Software Developer, Android (Growth)](https://job-boards.greenhouse.io/textnowinc/jobs/4549312009) | San Francisco, CA - Hybrid | 2026-12-11 |
 | Zeta Global | [Senior Frontend Engineer](https://job-boards.greenhouse.io/zetaglobal/jobs/6290563004) | Remote - United States | 2026-12-11 |
 | Zeta Global | [Senior Frontend Engineer](https://job-boards.greenhouse.io/zetaglobal/jobs/6281761004) | San Francisco, CA | 2026-12-11 |
 
@@ -100,9 +90,6 @@ A fresh posting has fewer applicants ahead of you. If you've been sending applic
 | Anduril Industries | [Field Software Engineer](https://boards.greenhouse.io/andurilindustries/jobs/5323709007?gh_jid=5323709007) | Broomfield, Colorado, United States; Fort Collins, Colorado, United States | 2026-12-11 |
 | Bandwidth | [Sr. Software Engineer (Messaging)](https://job-boards.greenhouse.io/bandwidth/jobs/8469669) | Raleigh, NC | 2026-12-11 |
 | Bandwidth | [Sr. Software Engineer (Billing)](https://job-boards.greenhouse.io/bandwidth/jobs/8448189) | Raleigh, NC | 2026-12-11 |
-| Periodic Labs | [Software Engineer, Autonomous Lab](https://jobs.ashbyhq.com/periodic-labs/08f2c766-fdab-41d8-b261-cfb0190a8481) | Menlo Park, CA | 2026-12-11 |
-| Pariveda Solutions | [Senior Software Engineer](https://jobs.ashbyhq.com/pariveda/a6900d11-a390-4a21-a2bb-9b2945706872) | San Francisco | 2026-12-10 |
-| Smartsheet Job Ads | [Senior Software Engineer (Backend Development)](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8474399) | Bellevue, WA, USA | 2026-12-10 |
 
 ---
 
