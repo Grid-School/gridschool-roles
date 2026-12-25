@@ -1,6 +1,6 @@
 # Engineering roles posted in the last few days
 
-64 US software engineering roles, posted in the last 3 days, from companies' own job boards. Updated December 24, 2026.
+59 US software engineering roles, posted in the last 3 days, from companies' own job boards. Updated December 25, 2026.
 
 Every link goes to the company's own posting. We don't sit in between. The list is gathered automatically from public job boards, so check the posting before you apply; some will have closed.
 
@@ -19,14 +19,12 @@ A fresh posting has fewer applicants ahead of you. If you've been sending applic
 | Serval | [Solutions Engineering Leader, Mid-Market](https://jobs.ashbyhq.com/Serval/4009a80d-9b5b-4a54-98f4-388f73e4f215) | San Francisco; New York +1 | 2026-12-23 |
 | Anthropic | [Commercial Counsel, Forward Deployed Engineering (FDE)](https://job-boards.greenhouse.io/anthropic/jobs/5517985008) | New York City, NY; San Francisco, CA +1 | 2026-12-22 |
 | Clera | [Field / Deployment Engineer](https://jobs.ashbyhq.com/Clera/3977f7dd-bb7c-4f79-843d-5ef35d9a3679) | San Francisco | 2026-12-22 |
-| Encord | [Forward Deployed Software Engineer](https://jobs.ashbyhq.com/encord/10efd95e-931a-4d0f-a7ed-1f034368af6a) | San Francisco; New York | 2026-12-21 |
-| Box | [Enterprise Solutions Engineer](https://job-boards.greenhouse.io/boxinc/jobs/8506365) | New York, NY, United States | 2026-12-21 |
-| Conveo.ai | [Forward Deployed Engineer - New York](https://jobs.ashbyhq.com/conveo/dfc30f1e-fc7f-49d5-ab38-c3ee1b1b288c) | New York | 2026-12-21 |
 
 ## AI and machine learning
 
 | Company | Role | Where | Posted |
 | --- | --- | --- | --- |
+| Geotab | [Senior AI-Native Software Developer](https://job-boards.greenhouse.io/geotab/jobs/5506977008) | Atlanta, Georgia - USA | 2026-12-24 |
 | DiDi Labs | [Machine Learning Engineer - Agentic AI](https://job-boards.greenhouse.io/didi/jobs/8512535) | San Jose, CA | 2026-12-24 |
 | OpenArt AI | [AI Software Engineer](https://jobs.ashbyhq.com/openart/8e6e5f2b-c25f-4690-b442-8e515d960a44) | San Carlos, California, USA | 2026-12-23 |
 | OpenArt AI | [Senior AI Software Engineer](https://jobs.ashbyhq.com/openart/9cde7b66-33c8-4017-be8f-8ce837164e95) | San Carlos, California, USA | 2026-12-23 |
@@ -37,14 +35,13 @@ A fresh posting has fewer applicants ahead of you. If you've been sending applic
 | Clera | [Senior Full-Stack Engineer, AI Applications](https://jobs.ashbyhq.com/Clera/f04f1c05-6144-4f31-b039-3650ee1c4b9c) | United States (Remote) | 2026-12-22 |
 | Tebra | [Senior Machine Learning Engineer](https://job-boards.greenhouse.io/tebra/jobs/4764529005) | United States - Remote | 2026-12-22 |
 | Clera | [Machine Learning Engineer](https://jobs.ashbyhq.com/Clera/fe817db7-fb86-4ce8-ba72-5a4d8e827207) | United States (Remote) | 2026-12-22 |
-| UMRF Ventures Website | [Associate AI Solutions Developer](https://job-boards.greenhouse.io/umrfventures/jobs/4559317009) | Memphis, TN | 2026-12-21 |
-| Latitude AI | [Machine Learning Engineer, Perception and Autonomy](https://job-boards.greenhouse.io/latitude/jobs/8506487) | Pittsburgh, PA, Palo Alto, CA, Detroit, MI, Remote | 2026-12-21 |
-| 84.51° | [Lead AI/ML Engineer (P4023)](https://job-boards.greenhouse.io/8451/jobs/8971208002) | Cincinnati, OH; Chicago, IL | 2026-12-21 |
 
 ## Data and infrastructure
 
 | Company | Role | Where | Posted |
 | --- | --- | --- | --- |
+| Clera | [Senior Software Engineer, Infrastructure](https://jobs.ashbyhq.com/Clera/58aa1334-e392-40eb-811e-0528cac2134f) | United States | 2026-12-24 |
+| Clera | [Research Engineer, Synthetic Data](https://jobs.ashbyhq.com/Clera/780a113e-b96c-49d9-93b7-8318cb05d66f) | United States | 2026-12-24 |
 | Axon | [Senior Developer I, Integrations & Data, ARC](https://job-boards.greenhouse.io/axon/jobs/8242779003) | New York-Office(27th St) | 2026-12-23 |
 | Real Chemistry | [Senior Data Engineer](https://job-boards.greenhouse.io/realchemistry/jobs/5519745008) | Water Street - New York | 2026-12-23 |
 | Aledade | [Senior Software Engineer II- Backend/Data](https://jobs.lever.co/aledade/3e39ec09-0e0f-4a77-b2aa-bdb8696b101d) | Remote, United States | 2026-12-23 |
@@ -55,12 +52,9 @@ A fresh posting has fewer applicants ahead of you. If you've been sending applic
 | Harvey | [Data Operations Engineer](https://jobs.ashbyhq.com/harvey/9a3eefb5-fe39-40a3-a70c-62de8e7493f3) | San Francisco | 2026-12-23 |
 | Rothera | [Platform Engineer](https://job-boards.greenhouse.io/rotheramarketsllc/jobs/4567488009) | Chicago, IL, New York City, NY | 2026-12-23 |
 | Zoox | [Senior Software Engineer - Data Offload](https://jobs.lever.co/zoox/902e4cf1-10ca-41fe-abe6-a6494a906ec0) | Foster City, CA | 2026-12-23 |
-| Clera | [Platform Engineer (Kubernetes)](https://jobs.ashbyhq.com/Clera/938fe799-b37d-42cb-9552-fb978f6fcf6c) | San Francisco | 2026-12-23 |
-| Clera | [Data Infrastructure Engineer (Query Engine)](https://jobs.ashbyhq.com/Clera/491e0766-0297-4371-8e96-7b11b35de438) | San Mateo | 2026-12-23 |
 | Instead | [DevOps and Security Engineer](https://job-boards.greenhouse.io/instead/jobs/8242293003) | San Francisco | 2026-12-23 |
 | Apptronik | [Senior Robot Platform Software Engineer](https://boards.greenhouse.io/apptronik/jobs/6304956004?gh_jid=6304956004) | Austin, TX | 2026-12-23 |
 | Triumph | [Senior Software Engineer (Product Platform)](https://jobs.ashbyhq.com/triumph-arcade/136027d0-f110-4868-b430-4c61703b9196) | San Francisco HQ | 2026-12-23 |
-| Trace3 | [Enterprise Platform Developer / PSA platforms - Remote (US based)](https://job-boards.greenhouse.io/trace3/jobs/8510362?gh_jid=8510362) | Chicago, IL | 2026-12-23 |
 | Robinhood | [Analytics Engineer, Platforms Data Science](https://boards.greenhouse.io/robinhood/jobs/8502582?t=gh_src=&gh_jid=8502582) | Menlo Park, CA | 2026-12-22 |
 | Triumph | [Senior Software Engineer (Infrastructure)](https://jobs.ashbyhq.com/triumph-arcade/50b00b4c-8457-40ac-b536-db484a14728d) | San Francisco HQ | 2026-12-22 |
 | DoorDash USA | [Senior Software Engineer, Deploy Platform](https://job-boards.greenhouse.io/doordashusa/jobs/8506755) | New York City, NY | 2026-12-22 |
@@ -80,8 +74,9 @@ A fresh posting has fewer applicants ahead of you. If you've been sending applic
 
 | Company | Role | Where | Posted |
 | --- | --- | --- | --- |
+| Axon | [Full Stack Software Engineer I, Partner Portal & Admin](https://job-boards.greenhouse.io/axon/jobs/8242783003) | New York-Office(27th St) | 2026-12-24 |
+| QuEra Computing, Inc. | [Senior Scientific Software Engineer - Logical SDK](https://job-boards.greenhouse.io/queracomputinginc/jobs/5520009008) | Boston, MA, USA | 2026-12-24 |
 | Axon | [Full Stack Software Engineer I, Marketplace](https://job-boards.greenhouse.io/axon/jobs/8242781003) | New York-Office(27th St) | 2026-12-23 |
-| Axon | [Senior Full Stack Software Engineer I, ARC](https://job-boards.greenhouse.io/axon/jobs/8242618003) | New York-Office(27th St) | 2026-12-23 |
 | Aledade | [Senior Software Engineer II- Full Stack](https://jobs.lever.co/aledade/459b9045-d802-4aec-8e39-df93c9984671) | Remote, United States | 2026-12-23 |
 | Anduril Industries | [Senior Production Software Engineer](https://boards.greenhouse.io/andurilindustries/jobs/5336139007?gh_jid=5336139007) | Waltham, Massachusetts, United States | 2026-12-23 |
 | Anduril Industries | [Senior Mission Software Engineer](https://boards.greenhouse.io/andurilindustries/jobs/5336116007?gh_jid=5336116007) | Waltham, Massachusetts, United States | 2026-12-23 |
