@@ -1,6 +1,6 @@
 # Engineering roles posted in the last few days
 
-42 US software engineering roles, posted in the last 3 days, from companies' own job boards. Updated December 26, 2026.
+24 US software engineering roles, posted in the last 3 days, from companies' own job boards. Updated December 29, 2026.
 
 Every link goes to the company's own posting. We don't sit in between. The list is gathered automatically from public job boards, so check the posting before you apply; some will have closed.
 
@@ -10,68 +10,45 @@ A fresh posting has fewer applicants ahead of you. If you've been sending applic
 
 | Company | Role | Where | Posted |
 | --- | --- | --- | --- |
-| Relling | [(LA) Field Deployment Engineer, Shipyard Automation](https://jobs.ashbyhq.com/Relling/f66018df-371d-42ac-9c0c-5946f6348a24) | Louisiana | 2026-12-23 |
-| Fin | [Senior Solutions Engineer](https://job-boards.greenhouse.io/intercom/jobs/8512278) | New York, New York | 2026-12-23 |
-| Anduril Industries | [Forward Deployed Engineer](https://boards.greenhouse.io/andurilindustries/jobs/5336183007?gh_jid=5336183007) | Waltham, Massachusetts, United States | 2026-12-23 |
-| Faraday Future | [Forward Deployed Engineer (FDE)](https://job-boards.greenhouse.io/faradayfuture/jobs/8242561003) | El Segundo, California, United States; Fremont, California, United States | 2026-12-23 |
-| Clera | [Senior Solutions Engineer](https://jobs.ashbyhq.com/Clera/682d19f3-8f62-4075-8310-3ee5e4b3856d) | Chicago (remote) | 2026-12-23 |
+| Clera | [Senior Forward Deployed Engineer](https://jobs.ashbyhq.com/Clera/6ba54ea1-dd32-4986-b55d-0cac66c82349) | San Francisco | 2026-12-28 |
+| Clera | [Forward Deployed Engineer](https://jobs.ashbyhq.com/Clera/ac577a31-1903-490f-a5b6-64b3ebdc9e93) | San Francisco | 2026-12-26 |
 
 ## AI and machine learning
 
 | Company | Role | Where | Posted |
 | --- | --- | --- | --- |
-| Clera | [Mid-Level AI Engineer](https://jobs.ashbyhq.com/Clera/62c0acf7-266d-484e-9725-39eae0623089) | San Francisco | 2026-12-25 |
-| Geotab | [Senior AI-Native Software Developer](https://job-boards.greenhouse.io/geotab/jobs/5506977008) | Atlanta, Georgia - USA | 2026-12-24 |
-| DiDi Labs | [Machine Learning Engineer - Agentic AI](https://job-boards.greenhouse.io/didi/jobs/8512535) | San Jose, CA | 2026-12-24 |
-| OpenArt AI | [AI Software Engineer](https://jobs.ashbyhq.com/openart/8e6e5f2b-c25f-4690-b442-8e515d960a44) | San Carlos, California, USA | 2026-12-23 |
-| OpenArt AI | [Senior AI Software Engineer](https://jobs.ashbyhq.com/openart/9cde7b66-33c8-4017-be8f-8ce837164e95) | San Carlos, California, USA | 2026-12-23 |
-| Robinhood | [Senior Software Engineer, Agentic Apps](https://boards.greenhouse.io/robinhood/jobs/8507819?t=gh_src=&gh_jid=8507819) | Menlo Park, CA; New York, NY | 2026-12-23 |
-| The Voleon Group | [Senior IT Systems Engineer, AI & Automation](https://jobs.ashbyhq.com/voleon/100efb93-0b3e-43fb-991a-3ebe8374b443) | Remote, United States; New York City, NY +1 | 2026-12-23 |
-| Standard Subsea | [Software Engineer, Perception](https://jobs.ashbyhq.com/standardsubsea/4e8649ba-59ac-4e13-9553-16290ba4d431) | El Segundo, CA | 2026-12-23 |
-| Cognitiv | [Machine Learning Engineer, Features (Ad Tech)](https://job-boards.greenhouse.io/cognitiv/jobs/4567157009) | San Mateo | 2026-12-23 |
+| Nasdaq | [UI Developer / AI Platform](https://job-boards.greenhouse.io/nasdaq/jobs/4566109009) | Atlanta | 2026-12-28 |
+| Clera | [AI Engineer, Core Product](https://jobs.ashbyhq.com/Clera/1e8ec98c-cd6b-4246-b5df-06751e561023) | San Francisco | 2026-12-28 |
+| TELUS Digital | [Vice President, Engineering - Digital CX AI](https://jobs.ashbyhq.com/telus-digital/b2af00bc-b706-40d7-b804-afb6e5d9dbe2) | Charlottesville, VA; Boston, MA +2 | 2026-12-28 |
+| Clera | [Mid-Level Machine Learning Engineer](https://jobs.ashbyhq.com/Clera/0bed018e-8011-44fe-a755-247df9988f2c) | San Francisco | 2026-12-27 |
 
 ## Data and infrastructure
 
 | Company | Role | Where | Posted |
 | --- | --- | --- | --- |
-| Clera | [Clinical Data Engineer](https://jobs.ashbyhq.com/Clera/261db5d2-7a4b-4195-b2f5-6aca9bb24a12) | San Francisco | 2026-12-25 |
-| Clera | [Lead Research Engineer, Data Quality](https://jobs.ashbyhq.com/Clera/903afa52-ac0c-4444-a7e9-9e2f4c1f9351) | United States | 2026-12-25 |
-| Axon | [Senior Developer I, Integrations & Data, ARC](https://job-boards.greenhouse.io/axon/jobs/8242779003) | New York-Office(27th St) | 2026-12-23 |
-| Real Chemistry | [Senior Data Engineer](https://job-boards.greenhouse.io/realchemistry/jobs/5519745008) | Water Street - New York | 2026-12-23 |
-| Aledade | [Senior Software Engineer II- Backend/Data](https://jobs.lever.co/aledade/3e39ec09-0e0f-4a77-b2aa-bdb8696b101d) | Remote, United States | 2026-12-23 |
-| Aledade | [Senior Software Engineer I- Backend/Data](https://jobs.lever.co/aledade/353a0ece-d7b7-4f90-b487-dd1006f6488a) | Remote, United States | 2026-12-23 |
-| Impiricus | [Data Platform & Integration Engineer (Contract)](https://job-boards.greenhouse.io/impiricus/jobs/5519287008) | Remote, USA | 2026-12-23 |
-| Accenture Federal Services | [Data Engineer - Avanade Conversion](https://boards.greenhouse.io/accenturefederalservices/jobs/4738163006?gh_jid=4738163006) | Washington, DC | 2026-12-23 |
-| Harvey | [Data Operations Engineer](https://jobs.ashbyhq.com/harvey/ec87ff51-18b7-4c47-8e17-056e214b3bf3) | Chicago | 2026-12-23 |
-| Harvey | [Data Operations Engineer](https://jobs.ashbyhq.com/harvey/9a3eefb5-fe39-40a3-a70c-62de8e7493f3) | San Francisco | 2026-12-23 |
-| Rothera | [Platform Engineer](https://job-boards.greenhouse.io/rotheramarketsllc/jobs/4567488009) | Chicago, IL, New York City, NY | 2026-12-23 |
-| Zoox | [Senior Software Engineer - Data Offload](https://jobs.lever.co/zoox/902e4cf1-10ca-41fe-abe6-a6494a906ec0) | Foster City, CA | 2026-12-23 |
-
-## Frontend and mobile
-
-| Company | Role | Where | Posted |
-| --- | --- | --- | --- |
-| Aledade | [Software Engineer II- Front End](https://jobs.lever.co/aledade/c77bdfe2-2c17-45c5-9bc9-96b5b852e940) | Remote, United States | 2026-12-23 |
-| Braze | [Senior Software Engineer II, iOS](https://job-boards.greenhouse.io/braze/jobs/8499045) | San Francisco | 2026-12-23 |
-| Braze | [Senior Software Engineer II, iOS](https://job-boards.greenhouse.io/braze/jobs/8499030) | Chicago | 2026-12-23 |
-| Baseten | [Frontend Engineer](https://jobs.ashbyhq.com/baseten/1c769dfb-9e88-40e7-a5fe-fe1b738379c5) | San Francisco; New York | 2026-12-23 |
-| Gallup | [Full Stack Web Engineer – Client facing (Gallup Access)](https://job-boards.greenhouse.io/gallup/jobs/4558011009) | San Francisco | 2026-12-23 |
+| Adaption Labs | [Infrastructure Engineer](https://jobs.ashbyhq.com/adaption/eb63a580-031e-42e1-b22c-9bb409e66e5b) | Bay Area; San Francisco | 2026-12-29 |
+| Pangram Labs | [Senior DevOps Engineer](https://jobs.ashbyhq.com/pangramlabs/a6e868e1-da65-4415-b4c6-c226c912f1d6) | New York City | 2026-12-28 |
+| Clera | [Founding Infrastructure Engineer](https://jobs.ashbyhq.com/Clera/e73e2a6f-ebaa-4c65-acb8-0a3c3a5346dc) | San Francisco | 2026-12-28 |
+| Clera | [Infrastructure Engineer](https://jobs.ashbyhq.com/Clera/b3c237d3-53e2-431c-aac3-817d991ccf54) | San Francisco | 2026-12-28 |
+| ClickHouse | [Senior Cloud Platform Engineer - Control Plane](https://jobs.ashbyhq.com/clickhouse/bce68475-1f05-4e12-93b9-913bc16fc74d) | United States (remote) | 2026-12-27 |
 
 ## Backend and full stack
 
 | Company | Role | Where | Posted |
 | --- | --- | --- | --- |
-| Phamily | [Senior Software Engineer (Value Based Care)](https://job-boards.greenhouse.io/jobsatphamily/jobs/5520295008) | Chicago, IL | 2026-12-26 |
-| Clera | [Founding Software Engineer](https://jobs.ashbyhq.com/Clera/b664fc79-f503-4ab0-88aa-3a6368f7ecb2) | United States | 2026-12-25 |
-| Axon | [Full Stack Software Engineer I, Partner Portal & Admin](https://job-boards.greenhouse.io/axon/jobs/8242783003) | New York-Office(27th St) | 2026-12-24 |
-| QuEra Computing, Inc. | [Senior Scientific Software Engineer - Logical SDK](https://job-boards.greenhouse.io/queracomputinginc/jobs/5520009008) | Boston, MA, USA | 2026-12-24 |
-| Axon | [Full Stack Software Engineer I, Marketplace](https://job-boards.greenhouse.io/axon/jobs/8242781003) | New York-Office(27th St) | 2026-12-23 |
-| Aledade | [Senior Software Engineer II- Full Stack](https://jobs.lever.co/aledade/459b9045-d802-4aec-8e39-df93c9984671) | Remote, United States | 2026-12-23 |
-| Anduril Industries | [Senior Production Software Engineer](https://boards.greenhouse.io/andurilindustries/jobs/5336139007?gh_jid=5336139007) | Waltham, Massachusetts, United States | 2026-12-23 |
-| Anduril Industries | [Senior Mission Software Engineer](https://boards.greenhouse.io/andurilindustries/jobs/5336116007?gh_jid=5336116007) | Waltham, Massachusetts, United States | 2026-12-23 |
-| Standard Subsea | [Software Engineer, Simulation](https://jobs.ashbyhq.com/standardsubsea/1110f84d-e7d8-4e84-95ee-112f375ad122) | El Segundo, CA | 2026-12-23 |
-| Standard Subsea | [Senior Software Engineer, Mission Control](https://jobs.ashbyhq.com/standardsubsea/cd2279cd-cb98-4155-8e14-6ea84cc2c3d7) | El Segundo, CA | 2026-12-23 |
-| Capstone Investment Advisors | [2027 - Software Engineer, Digital Transformation](https://job-boards.greenhouse.io/capstoneinvestmentadvisors/jobs/8998891002) | New York, New York | 2026-12-23 |
+| onX | [Senior Backend Engineer](https://job-boards.greenhouse.io/onxmaps/jobs/4737767006) | Austin, Texas, United States; Bozeman, Montana, United States +6 | 2026-12-28 |
+| ClickHouse | [Sr. Software Engineer - Console Core API](https://jobs.ashbyhq.com/clickhouse/c324f19f-67d6-43ca-97ba-4a76a98a809a) | United States (remote) | 2026-12-28 |
+| Anduril Industries | [Software Production Engineer, Radar Systems](https://boards.greenhouse.io/andurilindustries/jobs/5338887007?gh_jid=5338887007) | Fort Collins, Colorado, United States | 2026-12-28 |
+| Anduril Industries | [Senior Production Software Engineer, Radar Systems](https://boards.greenhouse.io/andurilindustries/jobs/5338886007?gh_jid=5338886007) | Fort Collins, Colorado, United States | 2026-12-28 |
+| Lambda | [Senior Software Engineer - Billing & Payments Fraud](https://jobs.ashbyhq.com/Lambda/0342f2f4-1ea4-451b-a1dd-84e707e5fef0) | San Francisco Office (Fremont St) | 2026-12-28 |
+| Fervo Energy | [Software Engineer, Enterprise Applications](https://job-boards.greenhouse.io/fervoenergy/jobs/4570121009) | Oakland, CA | 2026-12-28 |
+| Verkada | [Backend Engineer - Intercom](https://job-boards.greenhouse.io/verkada/jobs/5328023007) | San Mateo, CA United States | 2026-12-28 |
+| Parallel Systems | [Software Engineer II, Real-Time Systems (Rust/C++)](https://boards.greenhouse.io/parallel/jobs/5338688007?gh_jid=5338688007) | Los Angeles, CA | 2026-12-28 |
+| Clera | [Senior Full-Stack Software Engineer, Design](https://jobs.ashbyhq.com/Clera/f4397a8d-df83-4981-b7a5-e6abd66cc0d3) | San Francisco | 2026-12-28 |
+| Clera | [Software Engineer, Video Pipeline](https://jobs.ashbyhq.com/Clera/242842ef-92a4-44fd-81e7-c3bafdaeabb3) | San Francisco | 2026-12-28 |
+| Winklevoss Capital | [Software Engineer](https://jobs.ashbyhq.com/winklevosscapital/fc6cc76c-3a3e-49d2-8e00-7c750954c54f) | New York City | 2026-12-28 |
+| DriveWealth | [Senior Software Development Engineer, Party & Account Services](https://jobs.ashbyhq.com/drivewealth/88e0bd26-04c5-4e58-92ef-d0130c992a65) | Chicago, IL | 2026-12-28 |
+| Meow | [Software Engineer - December 2026 Graduates](https://jobs.ashbyhq.com/meow/277055dc-d55f-4afd-93df-ac2b659fcec8) | New York City | 2026-12-28 |
 
 ---
 
