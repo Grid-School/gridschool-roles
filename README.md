@@ -1,6 +1,6 @@
 # Engineering roles posted in the last few days
 
-24 US software engineering roles, posted in the last 3 days, from companies' own job boards. Updated December 29, 2026.
+37 US software engineering roles, posted in the last 3 days, from companies' own job boards. Updated December 30, 2026.
 
 Every link goes to the company's own posting. We don't sit in between. The list is gathered automatically from public job boards, so check the posting before you apply; some will have closed.
 
@@ -10,22 +10,32 @@ A fresh posting has fewer applicants ahead of you. If you've been sending applic
 
 | Company | Role | Where | Posted |
 | --- | --- | --- | --- |
+| Clera | [Forward Deployed Engineer](https://jobs.ashbyhq.com/Clera/f4fa16bf-3e43-409d-9720-ad8311f9df2f) | New York (remote) | 2026-12-29 |
+| PingWind | [AI Solution Engineer](https://jobs.lever.co/pingwind/1e3167e1-cdb6-4e8d-beea-6aa1e4e433e1) | Mclean, VA | 2026-12-29 |
 | Clera | [Senior Forward Deployed Engineer](https://jobs.ashbyhq.com/Clera/6ba54ea1-dd32-4986-b55d-0cac66c82349) | San Francisco | 2026-12-28 |
-| Clera | [Forward Deployed Engineer](https://jobs.ashbyhq.com/Clera/ac577a31-1903-490f-a5b6-64b3ebdc9e93) | San Francisco | 2026-12-26 |
 
 ## AI and machine learning
 
 | Company | Role | Where | Posted |
 | --- | --- | --- | --- |
+| Teamworks | [Senior Software Engineer (Applied AI)](https://jobs.ashbyhq.com/teamworks/165b6ecf-c32e-4fdd-9adc-e70f133af3bf) | United States (remote) | 2026-12-29 |
+| Faire | [GTM AI Engineer](https://boards.greenhouse.io/faire/jobs/8996138002?gh_jid=8996138002) | San Francisco, CA | 2026-12-29 |
 | Nasdaq | [UI Developer / AI Platform](https://job-boards.greenhouse.io/nasdaq/jobs/4566109009) | Atlanta | 2026-12-28 |
-| Clera | [AI Engineer, Core Product](https://jobs.ashbyhq.com/Clera/1e8ec98c-cd6b-4246-b5df-06751e561023) | San Francisco | 2026-12-28 |
-| TELUS Digital | [Vice President, Engineering - Digital CX AI](https://jobs.ashbyhq.com/telus-digital/b2af00bc-b706-40d7-b804-afb6e5d9dbe2) | Charlottesville, VA; Boston, MA +2 | 2026-12-28 |
 | Clera | [Mid-Level Machine Learning Engineer](https://jobs.ashbyhq.com/Clera/0bed018e-8011-44fe-a755-247df9988f2c) | San Francisco | 2026-12-27 |
 
 ## Data and infrastructure
 
 | Company | Role | Where | Posted |
 | --- | --- | --- | --- |
+| Harper Group | [Platform Engineer](https://jobs.ashbyhq.com/harperinsure/c37d14bd-d7ae-4002-b814-ff31ce125f0b) | San Francisco | 2026-12-30 |
+| Anduril Industries | [DevOps Engineer](https://boards.greenhouse.io/andurilindustries/jobs/5340398007?gh_jid=5340398007) | Fort Collins, Colorado, United States | 2026-12-30 |
+| Anduril Industries | [DevOps Engineer, Radar](https://boards.greenhouse.io/andurilindustries/jobs/5340397007?gh_jid=5340397007) | Fort Collins, Colorado, United States | 2026-12-30 |
+| Allegiant Air | [Data Engineer](https://jobs.lever.co/allegiantair/8b483b27-3d7e-4898-b1c9-f69ac3745ed5) | Las Vegas, NV; Minneapolis, MN | 2026-12-29 |
+| Point C | [Senior Cloud Infrastructure Engineer (Azure & AWS)](https://job-boards.greenhouse.io/pointc/jobs/5513138008) | United States - Remote | 2026-12-29 |
+| Point C | [Cloud Infrastructure & Telephony Engineer](https://job-boards.greenhouse.io/pointc/jobs/5513129008) | United States - Remote | 2026-12-29 |
+| Tenstorrent | [Senior Platform Engineer, RISC-V](https://job-boards.greenhouse.io/tenstorrent/jobs/5339016007) | Austin, Texas, United States; Boston, Massachusetts, United States +1 | 2026-12-29 |
+| Aledade | [Senior Software Engineer I- Backend/Data](https://jobs.lever.co/aledade/2a8a3700-184d-4abb-bbc7-2c1bbcd7e603) | Remote, United States | 2026-12-29 |
+| Air | [Senior Backend Platform Engineer](https://job-boards.greenhouse.io/air/jobs/4571156009) | Pittsburgh, Pennsylvania, United States | 2026-12-29 |
 | Adaption Labs | [Infrastructure Engineer](https://jobs.ashbyhq.com/adaption/eb63a580-031e-42e1-b22c-9bb409e66e5b) | Bay Area; San Francisco | 2026-12-29 |
 | Pangram Labs | [Senior DevOps Engineer](https://jobs.ashbyhq.com/pangramlabs/a6e868e1-da65-4415-b4c6-c226c912f1d6) | New York City | 2026-12-28 |
 | Clera | [Founding Infrastructure Engineer](https://jobs.ashbyhq.com/Clera/e73e2a6f-ebaa-4c65-acb8-0a3c3a5346dc) | San Francisco | 2026-12-28 |
@@ -36,10 +46,13 @@ A fresh posting has fewer applicants ahead of you. If you've been sending applic
 
 | Company | Role | Where | Posted |
 | --- | --- | --- | --- |
+| Robinhood | [Backend Software Engineer, Credit Cards & Banking](https://boards.greenhouse.io/robinhood/jobs/8486080?t=gh_src=&gh_jid=8486080) | Bellevue, WA; Menlo Park, CA +1 | 2026-12-30 |
+| Anduril Industries | [Software Quality Engineer, Radar](https://boards.greenhouse.io/andurilindustries/jobs/5340396007?gh_jid=5340396007) | Fort Collins, Colorado, United States | 2026-12-30 |
+| Anduril Industries | [Senior Radar Engineer- Software/Algorithms](https://boards.greenhouse.io/andurilindustries/jobs/5340383007?gh_jid=5340383007) | Fort Collins, Colorado, United States | 2026-12-30 |
+| Samsung Semiconductor | [Senior GNSS Software Engineer](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8242604003) | San Jose, California, United States | 2026-12-29 |
+| Wealthsimple | [Senior Software Developer, Family Products](https://jobs.ashbyhq.com/wealthsimple/8e3b93ba-4e96-47eb-8f88-d53bd1b1b225) | Remote (US) | 2026-12-29 |
 | onX | [Senior Backend Engineer](https://job-boards.greenhouse.io/onxmaps/jobs/4737767006) | Austin, Texas, United States; Bozeman, Montana, United States +6 | 2026-12-28 |
 | ClickHouse | [Sr. Software Engineer - Console Core API](https://jobs.ashbyhq.com/clickhouse/c324f19f-67d6-43ca-97ba-4a76a98a809a) | United States (remote) | 2026-12-28 |
-| Anduril Industries | [Software Production Engineer, Radar Systems](https://boards.greenhouse.io/andurilindustries/jobs/5338887007?gh_jid=5338887007) | Fort Collins, Colorado, United States | 2026-12-28 |
-| Anduril Industries | [Senior Production Software Engineer, Radar Systems](https://boards.greenhouse.io/andurilindustries/jobs/5338886007?gh_jid=5338886007) | Fort Collins, Colorado, United States | 2026-12-28 |
 | Lambda | [Senior Software Engineer - Billing & Payments Fraud](https://jobs.ashbyhq.com/Lambda/0342f2f4-1ea4-451b-a1dd-84e707e5fef0) | San Francisco Office (Fremont St) | 2026-12-28 |
 | Fervo Energy | [Software Engineer, Enterprise Applications](https://job-boards.greenhouse.io/fervoenergy/jobs/4570121009) | Oakland, CA | 2026-12-28 |
 | Verkada | [Backend Engineer - Intercom](https://job-boards.greenhouse.io/verkada/jobs/5328023007) | San Mateo, CA United States | 2026-12-28 |
